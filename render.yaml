@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: nst2-app
+    env: python
+    buildCommand: ""
+    startCommand: streamlit run nst2_app.py --server.port=$PORT --server.address=0.0.0.0
